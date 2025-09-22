@@ -1,0 +1,78 @@
+.registracija-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    background-image: url('../public/christine-roy-ir5MHI6rPg0-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+}
+.rezervacija-page {
+    position: relative;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    image-rendering: auto;
+}
+
+.registracija-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+}
+
+.registracija-box h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.registracija-forma {
+    display: flex;
+    flex-direction: column;
+}
+
+.registracija-forma input {
+    margin: 10px 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.registracija-forma button {
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.registracija-forma button:hover {
+    background: #0056b3;
+}
+
+.registracija-box p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.registracija-box a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.registracija-box a:hover {
+    text-decoration: underline;
+}

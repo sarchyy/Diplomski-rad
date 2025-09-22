@@ -1,0 +1,53 @@
+.moje-rezervacije {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.lista-rezervacija {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.rez-kartica {
+    display: flex;
+    background: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.rez-kartica img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.rez-kartica div {
+    padding: 15px;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-wrap {
+    flex: 1;
+}
+
+.footer {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}

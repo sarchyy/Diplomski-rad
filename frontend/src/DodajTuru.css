@@ -1,0 +1,48 @@
+.dodaj-stranica {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.forma-destinacija {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.forma-destinacija input,
+.forma-destinacija textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+.forma-destinacija button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+}
+
+.forma-destinacija button:hover {
+    background-color: #218838;
+}
+.forma-siroka {
+    max-width: 800px;
+    margin: auto;
+}
